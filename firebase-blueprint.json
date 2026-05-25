@@ -1,0 +1,42 @@
+{
+  "entities": {
+    "User": {
+      "title": "User",
+      "description": "User profile information",
+      "type": "object",
+      "properties": {
+        "displayName": { "type": "string" },
+        "email": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["displayName", "email", "createdAt"]
+    },
+    "Letter": {
+      "title": "Letter",
+      "description": "A generated love letter",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "recipient": { "type": "string" },
+        "relation": { "type": "string" },
+        "timeApart": { "type": "string" },
+        "specialMemory": { "type": "string" },
+        "additionalMessage": { "type": "string" },
+        "tone": { "type": "string" },
+        "generatedContent": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "recipient", "relation", "generatedContent", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": "User",
+      "description": "User profiles"
+    },
+    "/letters/{letterId}": {
+      "schema": "Letter",
+      "description": "Generated letters storage"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Cartas del Corazón",
+  "description": "Una aplicación para reconectar con seres queridos a través de hermosas cartas escritas con inteligencia artificial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
